@@ -44,7 +44,7 @@ a:active {
     width: 100vw;
     height: 100vh;
     position: fixed;
-    background: #444546;
+    background: #003e3e;
     z-index: 999;
     display: flex;
     justify-content: center;
