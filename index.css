@@ -1,6 +1,10 @@
-/* <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet"> */
+/*
+  Fonts: add this to your HTML <head>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+*/
 
 * {
     margin: 0;
@@ -13,19 +17,11 @@
     --font-body:    "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-
-/* .playfair-display-<uniquifier> {
-  font-family: "Playfair Display", serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-} */
-
 body,html {
     padding:10px;
     margin:0px;
     font-family: var(--font-body);
-    font-weight:400;            /* was bold */
+    font-weight:400;
     line-height:1.6;
     color:#EBE6E6;
     background:#1e1e1f;
@@ -96,8 +92,6 @@ a:active {
 #links {
     margin:40px 0px;
     font-size:20px;
-    font-family: var(--font-body);
-    font-weight:500;
     /* width:100%; */
     transition:0.6s ease-in-out;
     color:#EBE6E6;
@@ -105,6 +99,8 @@ a:active {
     justify-content: center;
     flex-wrap: wrap;
     gap: 7px;
+    font-family: var(--font-body);
+    font-weight:500;
 }
 #links a {
     margin:0px 30px;
@@ -133,14 +129,14 @@ a:active {
     gap: 2rem;
 }
 #tagline {
-    font-family: var(--font-display);
-    font-weight:600;
-    font-size:28px;            
-    line-height:1.3;
-    letter-spacing:-0.02em;
+    font-size:28px;
     width:70%;
     text-align:left;
     padding:2% 8%;
+    font-family: var(--font-display);
+    font-weight:600;
+    line-height:1.3;
+    letter-spacing:-0.02em;
 }
 #tagline a {
     color:#EBE6E6;
@@ -214,7 +210,7 @@ a:active {
 }
 #contact table tr td {
     width:50%;
-    font-weight:500;            
+    font-weight:500;
     padding:10px 20px !important;
 }
 
@@ -240,7 +236,7 @@ a:active {
     border:0px;
     border-bottom:2px solid rgba(255,255,255,0.5);
     padding:8px 10px;
-    font-family: 'Comfortaa', cursive;
+    font-family: var(--font-body);
     font-size:18px;
     transition:0.4s ease-in-out;
     color:#EBE6E6;
@@ -252,7 +248,7 @@ a:active {
     border:0px;
     border-bottom:2px solid rgba(255,255,255,0.5);
     padding:8px 10px;
-    font-family: 'Comfortaa', cursive;
+    font-family: var(--font-body);
     font-size:18px;
     background:transparent;
     resize:none;
@@ -270,16 +266,14 @@ a:active {
 ::placeholder {
     color:#EBE6E6;
 }
-.btn_one, .btn_two {
-    font-family: var(--font-body);
-    font-weight:600;
-}
 .btn_one {
     color:white;
     padding:10px 40px;
     border-radius:50px;
     border:2px solid #EBE6E6;
     font-size:18px;
+    font-family: var(--font-body);
+    font-weight:600;
     background:transparent;
     transition:0.4s ease-in-out;
     margin:30px 10px;
@@ -290,7 +284,7 @@ a:active {
     color:#444546;
 }
 .publication div {
-    font-weight:normal;
+    font-weight:400;
 }
 .btn_two {
     color:#444546;
@@ -298,6 +292,8 @@ a:active {
     border-radius:50px;
     border:2px solid #EBE6E6;
     font-size:18px;
+    font-family: var(--font-body);
+    font-weight:600;
     background:#BA6262;
     transition:0.4s ease-in-out;
     margin:30px 10px;
@@ -399,9 +395,9 @@ a:active {
     }
     #tagline {
         width:90%;
-        font-size:30px;
+        font-size:24px;
         max-width: 800px;
-        padding: 24px;
+        padding: 30px;
         border-radius: 15px;
     }
     .btn_one {
@@ -428,7 +424,7 @@ a:active {
     width:100%;
     padding:10vh 0px;
     text-align:center;
-    font-weight:500;  
+    font-weight:500;
 }
 #footer a {
     font-size:18px;
